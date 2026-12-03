@@ -4,7 +4,7 @@
 
 No Quarter decomposes an engagement into goals, explores targets with concurrent specialist agents, executes real tools and browser automation, captures HTTP traffic, and produces evidence-backed findings — all through a clean English console.
 
-No Quarter is an internal rebadge of [FailSafe ARTEX](https://github.com/failsafe-security/artex) (AGPL-3.0), itself a source-built, audited English distribution of [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX). Full provenance and license notices are retained in `LICENSE`, `UPSTREAM.md`, `README.upstream.md`, and `audit/`.
+No Quarter is a source-built, audited English distribution of [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX). Full provenance and license notices are retained in `LICENSE`, `UPSTREAM.md`, `README.upstream.md`, and `audit/`.
 
 > **Authorized testing only.** No Quarter runs autonomous agents that execute shell commands, drive a real browser, and send live network traffic. Use it only against systems you own or have explicit written authorization to test.
 
@@ -151,14 +151,14 @@ Persistent Docker volumes to back up:
 To pull upstream changes later:
 
 ```bash
-git remote add upstream https://github.com/failsafe-security/artex.git
+git remote add upstream https://github.com/RuoJi6/ARTEX.git
 git fetch upstream
 git merge upstream/main
 ```
 
 ## License & provenance
 
-AGPL-3.0. No Quarter is a rebadge of [failsafe-security/artex](https://github.com/failsafe-security/artex), itself a source-built, audited English distribution of [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX).
+AGPL-3.0. No Quarter is a source-built, audited English distribution of [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX).
 
 - `LICENSE` — AGPL-3.0 full text
 - `UPSTREAM.md` — provenance and attribution

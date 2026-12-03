@@ -1,4 +1,4 @@
-# FailSafe ARTEX — upstream provenance
+# No Quarter — upstream provenance
 
 ## Source
 

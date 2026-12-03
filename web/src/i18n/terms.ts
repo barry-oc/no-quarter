@@ -8,7 +8,7 @@ export const termsMessages = {
     "By downloading, installing, accessing or using this software in any manner, you acknowledge that you have read, understood and agreed to be bound by this Statement in its entirety.",
   "terms.licenseTitle": "Article 1 · Definitions and open-source license",
   "terms.license":
-    "No Quarter is open-source software released under the GNU Affero General Public License v3.0 (AGPL-3.0), based on FailSafe ARTEX and RuoJi6/ARTEX. You may use, copy, modify and distribute it under that license. Any derivative work, including an online service provided to third parties over a network, must also be released under AGPL-3.0 with its complete corresponding source code made available to users. The accompanying LICENSE file contains the full AGPL-3.0 terms.",
+    "No Quarter is open-source software released under the GNU Affero General Public License v3.0 (AGPL-3.0), based on RuoJi6/ARTEX. You may use, copy, modify and distribute it under that license. Any derivative work, including an online service provided to third parties over a network, must also be released under AGPL-3.0 with its complete corresponding source code made available to users. The accompanying LICENSE file contains the full AGPL-3.0 terms.",
   "terms.scopeTitle": "Article 2 · Permitted use",
   "terms.scope":
     "This software is solely for personal learning, code research, discussion of security principles and technical verification in a local, isolated environment that you set up yourself. Permitted purposes include learning, academic research and code review that are neither offensive nor destructive. You must not use this software for any purpose other than those expressly permitted by this article.",

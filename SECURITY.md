@@ -4,7 +4,7 @@
 
 Do not open a public issue for a security problem. Report it privately:
 
-- **Email:** security@failsafe.security (replace with the monitored address)
+- **Email:** use a monitored project security address (fill in before publishing)
 - **GitHub:** use the repository's private vulnerability reporting form
 
 Include the affected version, a description, and a minimal reproduction. We

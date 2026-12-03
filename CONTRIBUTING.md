@@ -1,6 +1,6 @@
-# Contributing to FailSafe ARTEX
+# Contributing to No Quarter
 
-Thank you for contributing to FailSafe ARTEX. We welcome bug fixes, performance improvements, tests, and documentation updates that make ARTEX faster, safer to operate, and more effective for authorized security testing.
+Thank you for contributing to No Quarter. We welcome bug fixes, performance improvements, tests, and documentation updates that make No Quarter faster, safer to operate, and more effective for authorized security testing.
 
 ## Design Principles
 
