@@ -142,7 +142,7 @@ def main():
             status, _, _ = request(base, '/api/tasks')
             assert status == 401, f'anonymous /api/tasks: expected 401, got {status}'
             token = api(base, '/auth/init', 'POST', {'password': 'ARTEX-e2e-fixture-2026!'})['token']
-            login = api(base, '/auth/login', 'POST', {'username': 'ARTEX', 'password': 'ARTEX-e2e-fixture-2026!'})
+            login = api(base, '/auth/login', 'POST', {'username': 'admin', 'password': 'ARTEX-e2e-fixture-2026!'})
             assert login.get('token'), 'login returned no token'
             task = api(base, '/tasks', 'POST', {
                 'name': 'e2e task',

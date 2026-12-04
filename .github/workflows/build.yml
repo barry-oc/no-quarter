@@ -134,23 +134,23 @@ jobs:
           file: Dockerfile.safe
           platforms: linux/amd64
           load: true
-          tags: failsafe-security/artex:ci
+          tags: noquarter:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
       - name: Verify implant indicators and runtime user
-        run: make verify IMAGE=failsafe-security/artex:ci
+        run: make verify IMAGE=noquarter:ci
 
       - name: Verify api-recon preinstalled runtime
         run: |
           docker run --rm --network none --shm-size=1g -v "$PWD/ci:/ci:ro" \
-            --entrypoint node failsafe-security/artex:ci /ci/api-recon-smoke.js
+            --entrypoint node noquarter:ci /ci/api-recon-smoke.js
 
       - name: Boot and exercise the full image on an internal network
-        run: python3 ci/runtime_smoke.py failsafe-security/artex:ci
+        run: python3 ci/runtime_smoke.py noquarter:ci
 
       - name: Record image digest
-        run: docker image inspect failsafe-security/artex:ci --format '{{.Id}}' | tee image-id.txt
+        run: docker image inspect noquarter:ci --format '{{.Id}}' | tee image-id.txt
 
       - uses: actions/upload-artifact@v4
         with:

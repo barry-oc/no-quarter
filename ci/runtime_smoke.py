@@ -71,8 +71,8 @@ try:
     expect(api('/api/tasks'), 401)
     password = 'ARTEX-smoke-fixture-2026!'
     token = expect(api('/api/auth/init', 'POST', {'password': password}), 200)['token']
-    expect(api('/api/auth/login', 'POST', {'username': 'ARTEX', 'password': 'wrong', 'captcha': 'smoke-canary'}), 401)
-    expect(api('/api/auth/login', 'POST', {'username': 'ARTEX', 'password': password}), 200)
+    expect(api('/api/auth/login', 'POST', {'username': 'admin', 'password': 'wrong', 'captcha': 'smoke-canary'}), 401)
+    expect(api('/api/auth/login', 'POST', {'username': 'admin', 'password': password}), 200)
     expect(api('/api/tasks', token=token), 200)
     update = expect(api('/api/update/check?force=1', token=token), 200)
     assert update['disabled'] is True and update['has_update'] is False
