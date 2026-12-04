@@ -20,6 +20,15 @@ No Quarter is a source-built, audited English distribution of [RuoJi6/ARTEX](htt
 - **Evidence-backed findings** with a report-writing agent
 - **PostgreSQL** persistence with durable Docker volumes
 
+## Screenshots
+
+No Quarter running against [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/), a deliberately vulnerable web app — 18 verified findings (critical → medium) across SQL injection, XSS, broken access control, JWT forgery, SSRF, and NoSQL injection:
+
+| | |
+|---|---|
+| ![18 verified findings on Juice Shop](docs/screenshots/findings.png) | ![Console dashboard](docs/screenshots/dashboard.png) |
+| ![Agent tasks](docs/screenshots/tasks.png) | ![Captured HTTP traffic & intercept rules](docs/screenshots/intercept.png) |
+
 ## Architecture
 
 A three-stage build produces one self-contained image:
