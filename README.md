@@ -48,7 +48,7 @@ At runtime, Docker Compose runs two containers over a private network:
 
 ### Option A — prebuilt image (fastest)
 
-When `ghcr.io/<owner>/noquarter:latest` has been published (see `.github/workflows/docker-publish.yml`), colleagues skip the ~5 GB source build and are running in about two minutes:
+When `ghcr.io/barry-oc/noquarter:latest` has been published (see `.github/workflows/docker-publish.yml`), colleagues skip the ~5 GB source build and are running in about two minutes:
 
 **Windows (PowerShell):**
 

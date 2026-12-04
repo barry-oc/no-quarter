@@ -1,5 +1,5 @@
 # Distribution compose file for colleagues: pulls the prebuilt image from GHCR,
-# never builds. Replace YOUR-ORG with the GitHub org/owner that published the image.
+# never builds. Pulls the image published to GitHub Container Registry.
 name: noquarter
 
 services:
@@ -21,7 +21,7 @@ services:
       - no-new-privileges:true
 
   artex:
-    image: ghcr.io/YOUR-ORG/noquarter:latest
+    image: ghcr.io/barry-oc/noquarter:latest
     pull_policy: always
     depends_on:
       postgres:
