@@ -39,7 +39,7 @@ Use this file as a concise entry point for AI agents and LLMs working with this 
 ## Non-Negotiable Repository Invariants
 
 1. Build everything from audited source; never reference prebuilt upstream ARTEX images.
-2. Keep `selfupdate.Enabled = false` and `selfupdate.Repo = "failsafe-security/artex"`.
+2. Keep `selfupdate.Enabled = false` and `selfupdate.Repo = "barry-oc/no-quarter"`.
 3. Keep CORS credential-free (`Access-Control-Allow-Credentials` never set), console loopback-bound (`127.0.0.1:8787`), and recording proxy unpublished by default.
 4. Keep shipped code, prompts, UI copy, and docs in English (`go test ./internal/englishguard/...` must pass).
 5. Preserve offensive testing capabilities (root container parity, `nmap -sS`, Node 22, pinned Playwright/Chromium, skills, MCP) unless an explicit capability decision is made.

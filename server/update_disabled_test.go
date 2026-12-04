@@ -14,7 +14,7 @@ func TestOnlineUpdateDisabledForEveryVersion(t *testing.T) {
 	}
 	original := BuildVersion
 	t.Cleanup(func() { BuildVersion = original })
-	for _, version := range []string{"dev", "v0.3.15", "v0.3.15-failsafe.1"} {
+	for _, version := range []string{"dev", "v0.3.15", "v0.3.15-noquarter.1"} {
 		t.Run(version, func(t *testing.T) {
 			BuildVersion = version
 			s := &Server{} // No manager/provider: disabled routes must return before accessing either.

@@ -32,7 +32,7 @@ var ErrDisabled = errors.New("online update is disabled: local builds do not che
 // Repo remains a fixed source identifier; online access is disabled above.
 // Keep the URL derived from it so a future reviewed source edit cannot leave
 // a second, stale release source behind.
-const Repo = "failsafe-security/artex"
+const Repo = "barry-oc/no-quarter"
 const latestURL = "https://api.github.com/repos/" + Repo + "/releases/latest"
 
 // allowedHosts restricts the hosts the upgrade chain may reach. Together with checkRedirect below,

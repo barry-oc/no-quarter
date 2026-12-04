@@ -6,7 +6,7 @@ import sys
 import time
 import uuid
 
-IMAGE = sys.argv[1] if len(sys.argv) > 1 else 'failsafe-security/artex:ci'
+IMAGE = sys.argv[1] if len(sys.argv) > 1 else 'noquarter:ci'
 PG_IMAGE = 'postgres:16-alpine@sha256:0cefaabd882e42bcb2a2f3dc56d3ce4770560ba62fd7f197f1a2e008fd5731ab'
 name = 'artex-smoke-' + uuid.uuid4().hex[:10]
 pg, app, data, keys = (name + suffix for suffix in ('-pg', '-app', '-data', '-keys'))
